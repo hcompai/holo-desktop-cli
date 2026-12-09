@@ -203,14 +203,14 @@ wheels = [
 
 [[package]]
 name = "cua-driver"
-version = "0.58.1"
+version = "0.73.1"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a7/91/3c3c4dbcc5baa0452fc0364aa82e228221909a8bc8d558ed296f84090c06/cua_driver-0.58.1-py3-none-macosx_13_0_universal2.whl", hash = "sha256:466b86955584a0321fb617dabcf4ba4ed964f6ed90fdbd733e917bd81c1ae23c", size = 41887083, upload-time = "2026-11-23T15:10:32.81Z" },
-    { url = "https://files.pythonhosted.org/packages/d3/2d/f679aa5d52855ba13e05ba15796a61ad9244a83bff8823a454444680ee5e/cua_driver-0.58.1-py3-none-manylinux_2_31_aarch64.whl", hash = "sha256:9e12f9b4db102de3f7f0507cf8581b43bd1a5f0e9a26c105906cebf242650c9e", size = 27055205, upload-time = "2026-11-23T15:10:38.183Z" },
-    { url = "https://files.pythonhosted.org/packages/2b/b3/c195e9fc8b588a9d04e8c7f51862977ee5856057adbb1db34be1a3d3333b/cua_driver-0.58.1-py3-none-manylinux_2_31_x86_64.whl", hash = "sha256:52c3b28a9cf4dce24dd2a05ccd0d51d950bfb8d76703568a47385827367f40fb", size = 29070120, upload-time = "2026-11-23T15:10:35.779Z" },
-    { url = "https://files.pythonhosted.org/packages/c6/f1/67ed684936c352e921181f35707dab1420f19275944743838f3c180d1944/cua_driver-0.58.1-py3-none-win_amd64.whl", hash = "sha256:f7681225b4e2e92656e1dd773a6d781acf09f5205efcd837acacb9366df407fb", size = 30420714, upload-time = "2026-11-23T15:10:40.487Z" },
-    { url = "https://files.pythonhosted.org/packages/0e/0e/d864ef80ff4300aae9b08ecadc9cfa6fcbea1ae4851f0bd7e030625c1fc6/cua_driver-0.58.1-py3-none-win_arm64.whl", hash = "sha256:a08d6fdacf1af6bea569285fe0366fb2e39a099f28887698f79c69f6051cf7ab", size = 28118072, upload-time = "2026-11-23T15:10:42.934Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/e3/06c6f1a38da47c8c48f6cebd6e3c9d8aeddadeede4b6ab8eb986e113cc6c/cua_driver-0.73.1-py3-none-macosx_13_0_universal2.whl", hash = "sha256:572fe54bf9a556f5cc790349769ccda007fac61a4fa54211e767f5ce39c6c71b", size = 42752523, upload-time = "2026-12-07T15:10:08.664Z" },
+    { url = "https://files.pythonhosted.org/packages/c6/c0/01a5fbd9699df4710cd476d105125bc82228dfa0dbca1cbb227df0e04b9d/cua_driver-0.73.1-py3-none-manylinux_2_31_aarch64.whl", hash = "sha256:c17c045487d673530cdec1c9d1b5768ab98e336f4f0618280a53689cf09b12ca", size = 27609038, upload-time = "2026-12-07T15:10:17.541Z" },
+    { url = "https://files.pythonhosted.org/packages/88/cd/4f170ae78347a24a6bd44f503c4f14155babf21c380153a34c5bf5bba5d0/cua_driver-0.73.1-py3-none-manylinux_2_31_x86_64.whl", hash = "sha256:9b3cc6f56c9fe8d87ce3d3ebb49f0a4993eb1cb622a5a25c18d2c2f6f29a79fa", size = 29623080, upload-time = "2026-12-07T15:10:13.336Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/3c/d1bcf5a7d9f4d8a44da1c9c3c01cf40e06aa765f80f228713bfbfeceec40/cua_driver-0.73.1-py3-none-win_amd64.whl", hash = "sha256:f6ab3c50623a65a666275c9dd4fbe845d9b282e0a2426a7c7370456d7fc0b02f", size = 30902017, upload-time = "2026-12-07T15:10:23.032Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/70/8211c2f02dfd13f9d25145febbd8eda24e90fc16ddeaa14049bec8717207/cua_driver-0.73.1-py3-none-win_arm64.whl", hash = "sha256:146e84a6f45036da1a4e5313cf0c0b745669a198f85e83e5df696ff31c6a3ca0", size = 28576705, upload-time = "2026-12-07T15:10:27.465Z" },
 ]
 
 [[package]]
@@ -239,16 +239,16 @@ wheels = [
 
 [[package]]
 name = "hai-agents"
-version = "1.8.1"
+version = "1.8.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b7/45/396739733930b0f4e218eb81d96f1f97f4e75575b85521917999bffbbbef/hai_agents-1.8.1.tar.gz", hash = "sha256:1bb76752c3185ad714e8a8630e6bc980f4aefab81293d86cbcc1227b4ab055c4", size = 1456979, upload-time = "2026-12-04T19:54:22.764Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/64/0c/72fef6129a16e39ef246c45bdd35bebdb36da994b4a50b3dcd4e41115da9/hai_agents-1.8.3.tar.gz", hash = "sha256:b84f0c3a23c92423efe4c49f5cc6b6ffdd7e982906b06a2f197bb3c5d778d8d6", size = 1458443, upload-time = "2026-12-09T17:17:12.04Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/40/5f755daade9903e200cc78e24a8a13c824f37ff3bd7aa14209c914a00406/hai_agents-1.8.1-py3-none-any.whl", hash = "sha256:0172b95c8eed4e45d39758566b5c439e99ce4a9b2374c99c1fa0257ebeb0b749", size = 456296, upload-time = "2026-12-04T19:54:20.919Z" },
+    { url = "https://files.pythonhosted.org/packages/44/73/138c62e8056588017a0c1c6d352becadaaf1c92af7fda3bed2f0ade8a684/hai_agents-1.8.3-py3-none-any.whl", hash = "sha256:f62ce071673bb86c9b46814b80900c067e249d8fde46c5f3eed2f109b14e8e6e", size = 458481, upload-time = "2026-12-09T17:17:09.991Z" },
 ]
 
 [package.optional-dependencies]
@@ -270,7 +270,7 @@ workstation = [
 
 [[package]]
 name = "hai-drivers"
-version = "0.2.6"
+version = "0.2.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "markdownify" },
@@ -278,7 +278,7 @@ dependencies = [
     { name = "pydantic" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/27/5fb728e157f282444931c06764718704247b32a554e340372f9e695d619e/hai_drivers-0.2.6-py3-none-any.whl", hash = "sha256:f416c9566a184b2c242f7aec5126b673195d9888d5be3efd93b1340387b02d1b", size = 461620, upload-time = "2026-12-02T10:17:19.685Z" },
+    { url = "https://files.pythonhosted.org/packages/35/f7/e5cdbcc83bea6b33007b6cf24eb8e84444ec20ad043b90961a9d01f8f615/hai_drivers-0.2.7-py3-none-any.whl", hash = "sha256:62b1144ea77de993efd332a2b2635839eb0fc50299cf294d0c179edd7463c21b", size = 479673, upload-time = "2026-12-09T16:24:36.932Z" },
 ]
 
 [package.optional-dependencies]
@@ -304,7 +304,7 @@ web-cli = [
 
 [[package]]
 name = "holo-desktop-cli"
-version = "1.1.3"
+version = "1.1.4"
 source = { editable = "." }
 dependencies = [
     { name = "hai-agents", extra = ["cli", "workstation"] },
@@ -317,7 +317,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "hai-agents", extras = ["cli", "workstation"], specifier = ">=1.8.1" }]
+requires-dist = [{ name = "hai-agents", extras = ["cli", "workstation"], specifier = ">=1.8.3" }]
 
 [package.metadata.requires-dev]
 dev = [
