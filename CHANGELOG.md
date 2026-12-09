@@ -4,6 +4,10 @@ Notable changes per release. Versions follow [SemVer](https://semver.org). Dates
 
 The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+- Locks `hai-drivers` 0.2.7 (`cua-driver` 0.73.1).
+
 ## [1.1.3] - 2026-12-04
 
 - Requires `hai-agents` 1.8.1+ (`hai-agent-runtime` 0.1.40).
