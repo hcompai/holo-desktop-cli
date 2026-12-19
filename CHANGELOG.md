@@ -4,6 +4,10 @@ Notable changes per release. Versions follow [SemVer](https://semver.org). Dates
 
 The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.5] - 2026-12-19
+
+- Requires `hai-agents` 1.8.5+ (`hai-agent-runtime` 0.1.42).
+
 ## [1.1.4] - 2026-12-09
 
 - Requires `hai-agents` 1.8.3+ (`hai-agent-runtime` 0.1.41).
